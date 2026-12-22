@@ -50,8 +50,8 @@ Siga os passos abaixo para rodar o projeto localmente:
 </div>
 
 <div align="center">
-  <img src="COLE_AQUI_O_LINK_DA_IMAGEM_OU_VIDEO" alt="Imagem de demonstração da página">
-</div>
+  <img src="https://github.com/user-attachments/assets/e798090e-1e83-4bcc-ae9a-754b6c780811" alt="Imagem de demonstração da página">
+
 
 <br>
 
