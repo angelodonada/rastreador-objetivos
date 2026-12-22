@@ -50,7 +50,7 @@ Siga os passos abaixo para rodar o projeto localmente:
 </div>
 
 <div align="center">
-  <img src="COLE_AQUI_O_LINK_DA_IMAGEM_OU_VIDEO" alt="Vídeo de demonstração da página">
+  <img src="COLE_AQUI_O_LINK_DA_IMAGEM_OU_VIDEO" alt="Imagem de demonstração da página">
 </div>
 
 <br>

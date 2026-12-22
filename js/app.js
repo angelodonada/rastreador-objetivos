@@ -168,8 +168,8 @@
       txt.appendChild(titleRow);
       var meta = el("div", "meta");
       meta.innerHTML = SVG_CLOCK;
-      var progress = el("span", "count", n + " / " + g.vezes);
-      progress.appendChild(el("small", null, "nesta semana · " + g.vezes + (g.vezes === 1 ? " vez" : " vezes") + " por semana"));
+      var progress = el("span", "count", n + "/" + g.vezes);
+      progress.appendChild(el("small", null, " nesta semana · " + g.vezes + (g.vezes === 1 ? " vez" : " vezes") + " por semana"));
       meta.appendChild(progress);
       txt.appendChild(meta);
       if (g.descricao) txt.appendChild(el("p", null, g.descricao));
