@@ -56,7 +56,7 @@ Siga os passos abaixo para rodar o projeto localmente:
 <br>
 
 <div align="center">
-  <a href="COLE_AQUI_O_LINK_DO_DEPLOY">
+  <a href="https://angelodonada.github.io/rastreador-objetivos/">
     <button>Deploy</button>
   </a>
 </div>
